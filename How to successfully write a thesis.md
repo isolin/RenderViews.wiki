@@ -13,4 +13,11 @@ You topic is part of a larger project. The good news is that in connection with 
 ## Comments
 Therefore you have to keep it clean and readable with a lot of comments. Please be inspired by the comments in the AbstractRenderer and in the BasicThreeRenderer.
 ## Expressivenes
-You should use simple variable names only in special cases, e.g. the counter `i` in a for loop. Otherwise the variable and function names should describe the semantics of the object. Please also use consistent camelCase and correct identation.
+You should use simple variable names only in special cases, e.g. the counter `i` in a for loop. Otherwise the variable and function names should describe the semantics of the object. Please also use consistent CamelCase and correct indentation.
+## Debugging
+Considering the high popularity of JavaScript, its debugging is in particular difficult. There are several options
+* `alert("A popup window appears. Please to avoid.")`
+* `console.log("Great for reporting code flow and minor problems.")`
+* `throw "Very good for reporting fatal errors.";`
+
+# 
