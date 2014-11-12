@@ -9,17 +9,21 @@ You should collect references to scientific papers and books relevant to your to
 Collect the citations in a .bib file (use [JabRef](http://jabref.sourceforge.net/) for management) and write the thesis using LaTeX. For win the best is to use [MiKTeX](http://miktex.org/) with [TeXMaker](http://www.xm1math.net/texmaker/) (textual) or [LyX](http://www.lyx.org/) (visual).
 
 # Programming
-You topic is part of a larger project. The good news is that in connection with the work contributed by others you can easier achieve outstanding results. The bad news is that there will be many people looking at and working with your code. 
+You topic is part of a larger project. The good news is that in connection with the work contributed by others you can easier achieve outstanding results. The bad news is that there will be many people looking at and working with your code.
+
 ## Comments
 Therefore you have to keep it clean and readable with a lot of comments. Please be inspired by the comments in the AbstractRenderer and in the BasicThreeRenderer.
 ## Expressiveness
 You should use simple variable names only in special cases, e.g. the counter `i` in a for loop. Otherwise the variable and function names should describe the semantics of the object. Please also use consistent CamelCase and correct indentation.
+
 ## Debugging
 Considering the high popularity of JavaScript, its debugging is in particular difficult. There are several options
 * `alert("A popup window appears. Please to avoid.")`
 * `console.log("Great for reporting code flow and minor problems.")`
 * `throw "Very good for reporting fatal errors.";`
+
 ## Problems solving
 In case you get stuck at some point and neither FF nor CHR debugger can give you any hint, first try to search at google. In particular look for answers at [StackOverflow](http://stackoverflow.com/). In case you are using Three.js, have a look at their [examples](http://threejs.org/examples/). Try to get more debugging information by placing `console.log` calls, setting breakpoints and stepping through the code.
+
 ## Commits
 The only way to run your code is to make a commit or directly edit the repository. Please use the **dev** branch so that you do not affect the others which may link your files from the **master**. For each pull to the **master**, always include the description of changes. The **dev** commits should also contain very short annotations.
