@@ -1,0 +1,16 @@
+# Topic overview
+First you should get familiar with your topic. Search around on google, look for similar stuff. Search for demos, examples and tutorials. It might be useful to download trials of the main industrial software packages (e.g. [CityEngine](http://www.esri.com/software/cityengine)) and get familiar with the state of the art.
+
+For a bachelor's thesis there is only a little scientific contribution required. You should mainly focus on adapting or comparing existing visualization or rendering techniques. In case you develop your own, it will be a nice bonus. Remember that your thesis must be a result of a scientific expertise.
+
+# Scientific writing
+You should collect references to scientific papers and books relevant to your topic from the very beginning. If you base your work on examples from the internet, you need to find the scientific theory being their basis. References to internet pages are not considered to be peer reviewed, therefore such citations can be used only as a minor supplemental.
+
+Collect the citations in a .bib file (use [http://jabref.sourceforge.net/](JabRef) for management) and write the thesis using LaTeX. For win the best is to use [http://miktex.org/](MiKTeX) with [http://www.xm1math.net/texmaker/](TeXMaker) (textual) or [http://www.lyx.org/](LyX) (visual).
+
+# Programming
+You topic is part of a larger project. The good news is that in connection with the work contributed by others you can easier achieve outstanding results. The bad news is that there will be many people looking at and working with your code. 
+## Comments
+Therefore you have to keep it clean and readable with a lot of comments. Please be inspired by the comments in the AbstractRenderer and in the BasicThreeRenderer.
+## Expressivenes
+You should use simple variable names only in special cases, e.g. the counter `i` in a for loop. Otherwise the variable and function names should describe the semantics of the object. Please also use consistent camelCase and correct identation.
