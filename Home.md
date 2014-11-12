@@ -1,7 +1,20 @@
-Welcome to the wiki for the RenderViews of Beatrice!
+Welcome to the wiki for the RenderViews of Beatrice! There are currently four main development areas for the front end rendering.
 
 # Interaction (Aniko)
 # Photorealism (Robert)
+Adds advanced rendering techniques like 
+* rendering of shadows
+* areal lights 
+* ambient occlusion
+* irradiance volumes
+* depth of field
+* subsurcafe scattering
 # Non-photorealistic (Adam)
+Adds special techniques imitating drawing like 
+* zvýrazňovanie hrán
+* hatching
+* cel shading
+* ghost views
+* color temperature shading model
 # Graphs (Adam)
-
+Shows the full derivation tree 
