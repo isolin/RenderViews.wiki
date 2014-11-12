@@ -6,7 +6,7 @@ For a bachelor's thesis there is only a little scientific contribution required.
 # Scientific writing
 You should collect references to scientific papers and books relevant to your topic from the very beginning. If you base your work on examples from the internet, you need to find the scientific theory being their basis. References to internet pages are not considered to be peer reviewed, therefore such citations can be used only as a minor supplemental.
 
-Collect the citations in a .bib file (use [http://jabref.sourceforge.net/](JabRef) for management) and write the thesis using LaTeX. For win the best is to use [http://miktex.org/](MiKTeX) with [http://www.xm1math.net/texmaker/](TeXMaker) (textual) or [http://www.lyx.org/](LyX) (visual).
+Collect the citations in a .bib file (use [http://jabref.sourceforge.net/](JabRef) for management) and write the thesis using LaTeX. For win the best is to use [MiKTeX](http://miktex.org/) with [TeXMaker](http://www.xm1math.net/texmaker/) (textual) or [LyX](http://www.lyx.org/) (visual).
 
 # Programming
 You topic is part of a larger project. The good news is that in connection with the work contributed by others you can easier achieve outstanding results. The bad news is that there will be many people looking at and working with your code. 
