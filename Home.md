@@ -11,7 +11,7 @@ Adds advanced rendering techniques like
 * depth of field
 * subsurcafe scattering
 
-# Non-photorealistic (Adam)
+# Non-photorealistic (Andrej)
 Adds special techniques imitating drawing like 
 * emphasizing edges
 * hatching
