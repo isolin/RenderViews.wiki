@@ -13,7 +13,7 @@ Adds advanced rendering techniques like
 
 # Non-photorealistic (Adam)
 Adds special techniques imitating drawing like 
-* zvýrazňovanie hrán
+* emphasizing edges
 * hatching
 * cel shading
 * ghost views
