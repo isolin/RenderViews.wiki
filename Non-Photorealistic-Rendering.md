@@ -1,5 +1,5 @@
 # Resources
 * [Cross hatching](http://www.clicktorelease.com/code/cross-hatching/)
 * [Sketching](http://floored.com/blog/2014/sketch-rendering.html) - the main inspiration
-* [Order Independent Transparency](http://casual-effects.blogspot.sk/2014/03/weighted-blended-order-independent.html)
-* [Order Independent Transparency](http://floored.com/blog/2014/webgl-order-independent-transparency-single-render-target.html)
+* [Order Independent Transparency 1](http://casual-effects.blogspot.sk/2014/03/weighted-blended-order-independent.html)
+* [Order Independent Transparency 2](http://floored.com/blog/2014/webgl-order-independent-transparency-single-render-target.html)
