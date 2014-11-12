@@ -9,7 +9,7 @@ Adds advanced rendering techniques like
 * ambient occlusion
 * irradiance volumes
 * depth of field
-* subsurcafe scattering
+* subsurface scattering
 
 # Non-photorealistic (Andrej)
 Adds special techniques imitating drawing like 
