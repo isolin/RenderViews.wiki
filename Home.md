@@ -1,6 +1,9 @@
 Welcome to the wiki for the RenderViews of Beatrice! There are currently four main development areas for the front end rendering.
 
 # Interaction (Aniko)
+* desaturation and defocus
+* exploded views
+* perspective deformations
 
 # Photorealism (Robert)
 Adds advanced rendering techniques like 
@@ -8,7 +11,6 @@ Adds advanced rendering techniques like
 * areal lights 
 * ambient occlusion
 * irradiance volumes
-* depth of field
 * subsurface scattering
 
 # Non-photorealistic (Andrej)
@@ -16,7 +18,8 @@ Adds special techniques imitating drawing like
 * emphasizing edges
 * hatching
 * cel shading
-* ghost views
+* xray
+* ghost views (order-independent transparency)
 * color temperature shading model
 
 # Graphs (Adam)
