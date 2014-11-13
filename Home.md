@@ -1,6 +1,7 @@
 Welcome to the wiki for the RenderViews of Beatrice! There are currently four main development areas for the front end rendering.
 
 # Interaction (Aniko)
+* selections logic
 * desaturation and defocus
 * exploded views
 * perspective deformations
