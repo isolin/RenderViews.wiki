@@ -7,4 +7,4 @@
 * [D3 + Knockout] (http://mbostock.github.io/d3/talk/20111116/force-collapsible.html) - the best one
 * [another 1](http://www.voyce.com/index.php/2013/06/23/dynamic-d3-with-knockout-js/), [another 2] (http://www.voyce.com/index.php/2013/06/23/dynamic-d3-with-knockout-js/), [another 3](https://github.com/teodoran/d3-knockout-demo)
 
-Interesting may by [D3+](https://github.com/alexandersimoes/d3plus/wiki)
+Interesting may be also [D3+](https://github.com/alexandersimoes/d3plus/wiki).
