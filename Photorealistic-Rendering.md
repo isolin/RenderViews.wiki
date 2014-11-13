@@ -1,5 +1,6 @@
 ## Resources
 * [Irradiance Volumes] (http://codeflow.org/entries/2012/aug/25/webgl-deferred-irradiance-volumes/) and more
+* [Shadows](http://threejs.org/examples/#webgl_shadowmap)
 * [Soft Shadow Mapping] (http://codeflow.org/entries/2013/feb/15/soft-shadow-mapping/)
 * [Ambient Occlusion] (http://floored.com/blog/2013/ssao-screen-space-ambient-occlusion.html)
 * [SSAO Demo] (http://alteredqualia.com/three/examples/webgl_postprocessing_ssao.html)
