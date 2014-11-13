@@ -5,3 +5,6 @@
 * [Depth of Field 2] (http://threejs.org/examples/webgl_postprocessing_dof2.html)
 * [GPU picking](http://threejs.org/examples/#webgl_interactive_cubes_gpu)
 * [Dragging](http://threejs.org/examples/#webgl_interactive_draggablecubes)
+* [Image deformation](http://ie.microsoft.com/TESTdrive/Graphics/Warp/Default.html)
+* [Render to Texture](http://learningwebgl.com/blog/?p=1786)
+* [Deffered rendering](http://threejs.org/examples/webgldeferred_pointlights.html) and [deffered shading](http://floored.com/blog/2014/webgl-deferred-shading-gbuffer-floating-point-texture.html)
