@@ -23,5 +23,8 @@ Adds special techniques imitating drawing like
 * ghost views (order-independent transparency)
 * color temperature shading model
 
-# Graphs (Adam)
-Shows the full derivation tree in a 2D view. The leafs store the terminal shapes, inner nodes contain intermediate shapes.
+# Graph Exploration (Adam)
+* large trees
+* collapsing
+* selections
+* dragging
