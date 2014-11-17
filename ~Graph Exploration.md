@@ -11,6 +11,6 @@ Interesting may be also [D3+](https://github.com/alexandersimoes/d3plus/wiki).
 
 # Literature
 * [Visual Analysis of Large Graphs: State-of-the-Art and Future Research Challenges](https://hal.archives-ouvertes.fr/file/index/docid/712779/filename/CGF_STARnochanges-red.pdf)
-8 [Graph Visualization and Navigation in Information  Visualization: a Survey ](http://homepages.cwi.nl/~ivan/AboutMe/Publications/StarGraphVisuInInfoVis.pdf)
+* [Graph Visualization and Navigation in Information  Visualization: a Survey ](http://homepages.cwi.nl/~ivan/AboutMe/Publications/StarGraphVisuInInfoVis.pdf)
 * [The State of the Art in Visualizing Dynamic Graphs](http://www.visus.uni-stuttgart.de/uploads/tx_vispublications/eurovis14-star.pdf) and its [webpage](http://www.visus.uni-stuttgart.de/en/research/visualization-and-visual-analytics/dynamic-graph-visualization.html).
 * Call graphs in [State of the Art of Performance Visualization](http://charm.cs.illinois.edu/~bhatele/pubs/pdf/2014/eurovis2014.pdf)
