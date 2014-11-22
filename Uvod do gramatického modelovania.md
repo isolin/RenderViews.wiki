@@ -11,7 +11,7 @@ Počiatočná scéna zvyčajne obsahuje jeden jednoduchý objekt, ktorý sa ďal
 * **Poloha** Matica určujúca polohu v priestore (pozícia, natočenie, zväčšnie).
 * **Geometria **Originálny koncept pracoval iba s kvádrami. Rozšíril som ho na ľubovoľné polyhedrá.
 * **Symbol** Pozostatok z textových gramatík, používa sa pre základný popis objektu a hľadanie vhodných pravidiel.
-* **Atribúty** 
+* **Atribúty** Asociatívne pole s doplňujúcim popisom, napr. `{color = "red", height = "0.2"}`
 * **Materiál** Farba, textúra, všetko čo partí k výzoru.
 
 # Príkazy a pravidlá
