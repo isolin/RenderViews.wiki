@@ -4,15 +4,15 @@ Gramatiky pre procedurálne modelovanie sa začali používať v 70-tych rokoch.
 * **Popisnosť** Pravidlá dodávajú geometrickým operáciam zmysel
 
 # Základné princípy
-_Gramatika_ je súbor pravidiel, ktoré menia objekty v scéne. Každé pravidlo má presne defnované aké objekty môže meniť a akým spôsobom ich mení. Zatiaľ si veľmi neformálne môžeme predstaviť pravidlo, ktoré končeku halúzky pridá púčik. Gramatike musíme zadať neprázdnu _počiatočnú scénu_, na ktorej bude pracovať až kým sa všetky objekty nedostanú do _finálneho_ stavu. Finálny stav objekto sa dá určiť pomocou podmienok typu "Každý púčik je finálny", nastane však aj vtedy, keď sa daný objekt už nedá pozmeniť žiadnym pravidlom. Gramatika sa ľahko môže zacykliť, preto zvykneme po istom počte odvodení vyhlásiť scénu za finálnu.
+_Gramatika_ je súbor pravidiel, ktoré menia objekty v scéne. Každé pravidlo má presne defnované aké objekty môže meniť a akým spôsobom ich mení. Zatiaľ si veľmi neformálne môžeme predstaviť pravidlo, ktoré končeku halúzky pridá púčik. Gramatike musíme na začiatku zadať neprázdnu _počiatočnú scénu_, na ktorej bude pracovať až kým sa všetky objekty nedostanú do _finálneho_ stavu. Finálny stav objektu sa dá určiť pomocou podmienok typu "Ak je to púčik, tak je finálny". Objekt sa stane finálnym aj vtedy, keď sa už nedá pozmeniť žiadnym pravidlom. Gramatika sa ľahko môže zacykliť, preto zvykneme po nejakom (veľkom) počte odvodení vyhlásiť scénu za finálnu.
 
 # Triedy pravidiel
-Pravidlá budeme triediť do niekoľkých skupín, podľa toho akým spôsobom menia objekty v scéne. 
-1. Afínne transformácie (Posuň, Otoč, ...)
-2. Vzhľad (Farba, odlesky, vyžarovanie, ...)
-3. Význam (Symbol, Atribúty, ...)
-4. Generatívne (Delenie, štiepenie, rast)
-5. časom pribudnú aj ďalšie
+Pravidlá budeme triediť do niekoľkých rodín, podľa toho akým spôsobom menia objekty v scéne. Každá rodina obsahuje niekoľko tried. Pravidlá z jednej triedy vykonávajú rovnaký typ zmien na objektoch, líšia sa však v konkrétnych hodnotách. Napríklad `Translate(1.0, 1.5, -1.0)` a `Translate(0.3, 0.2, 0.1)` patria do triedy `Translate`. Triedy `Translate`, `Rotate`, `Scale` a `Reflect` patria do spoločnej rodiny `AffineTransformations`.
+1. `AffineTransformations` (`Translate`, `Rotate`, ...)
+2. `Appearance` (`Color`, `Reflection`, `Emission`, ...)
+3. `Meaning` (`Symbol`, `Attribute`, ...)
+4. `Generative` (`Split`, `Components`, `Extrusion`, ...)
+5. časom pribudnú ďalšie rodiny
 
 # Parametrizácia
 Každá trieda pravidiel má pevne danú množinu parametrov pre svoje pravidlá. Napríklad pravidlá triedy `Translate` budú mať parametre `dx`, `dy`, `dz`, kým pravidlá triedy `Color` budú mať parametre `r`, `g`, `b`, `a`. Ak by sme zadávali parametre pravidiel napevno (a nepoužili nerozhodnosť), gramatika by vždy generovala tú istú scénu. Preto sa pri jednoduchej parametrizácií zvyknú zadávať intervaly z ktorých sa náhodne vyberú hodnoty, napr. `Color(Rnd(0.9, 1.0), Rnd(0.0, 0.3), Rnd(0.0, 0.3))` zmení farbu na odtieň červenej. Zložitejšia parametrizácia môže byť založená na výpočte funkcií ako `Color(() => {var g = Rnd(0.0, 0.3); return new Vec3(Rnd(0.9, 1.0), g, 0.3 - g)})`. Parametrizácia je silný nástroj pre lokálne variácie, čisto parametricý systém nemôžeme označiť za procedurálne modelovanie. Chýbajú totiž topologické variácie, ktoré určujú štruktúru objektov aj ich rozmiestnenie v scéne.
