@@ -6,7 +6,10 @@ Gramatiky pre procedurálne modelovanie sa začali používať v 70-tych rokoch.
 # Základné princípy
 _Gramatika_ je súbor pravidiel, ktoré menia objekty v scéne. Každé pravidlo má presne defnované aké objekty môže meniť a akým spôsobom ich mení. Zatiaľ si veľmi neformálne môžeme predstaviť pravidlo, ktoré končeku halúzky pridá púčik. Gramatike musíme na začiatku zadať neprázdnu _počiatočnú scénu_, na ktorej bude pracovať až kým sa všetky objekty nedostanú do _finálneho_ stavu. Finálny stav objektu sa dá určiť pomocou podmienok typu "Ak je to púčik, tak je finálny". Objekt sa stane finálnym aj vtedy, keď sa už nedá pozmeniť žiadnym pravidlom. Gramatika sa ľahko môže zacykliť, preto zvykneme po nejakom (veľkom) počte odvodení vyhlásiť scénu za finálnu.
 
-# Triedy pravidiel
+# Príkazy a pravidlá
+Pravidlo je postupnosť príkazov. Len posledný príkaz môže objekty deliť alebo spájať. Terminológia pri rozlišovaní príkazov a pravidiel býva často nedôsledná. Napokon z kontextu sa väčšinou dá rýchlo a jednoznačne pochopiť či sa formálne jedná o pravidlo alebo príkaz. 
+
+# Triedy príkazov
 Pravidlá budeme triediť do niekoľkých rodín, podľa toho akým spôsobom menia objekty v scéne. Každá rodina obsahuje niekoľko tried. Pravidlá z jednej triedy vykonávajú rovnaký typ zmien na objektoch, líšia sa však v konkrétnych hodnotách. Napríklad `Translate(1.0, 1.5, -1.0)` a `Translate(0.3, 0.2, 0.1)` patria do triedy `Translate`. Triedy `Translate`, `Rotate`, `Scale` a `Reflect` patria do spoločnej rodiny `AffineTransformations`. Rozlišujeme nasledujúce rodiny:
 
 1. `AffineTransformations` (`Translate`, `Rotate`, ...)
