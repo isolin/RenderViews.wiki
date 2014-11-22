@@ -9,7 +9,7 @@ _Gramatika_ je súbor pravidiel, ktoré menia objekty v scéne. Každé pravidlo
 # Scéna a objekty
 Počiatočná scéna zvyčajne obsahuje jeden jednoduchý objekt, ktorý sa ďalej vyvíja. Každý objekt v sebe nesie niekoľko typov informácií:
 * **Poloha** Matica určujúca polohu v priestore (pozícia, natočenie, zväčšnie).
-* **Geometria **Originálny koncept pracoval iba s kvádrami. Rozšíril som ho na ľubovoľné polyhedrá.
+* **Geometria** Originálny koncept pracoval iba s kvádrami. Rozšíril som ho na ľubovoľné polyhedrá.
 * **Symbol** Pozostatok z textových gramatík, používa sa pre základný popis objektu a hľadanie vhodných pravidiel.
 * **Atribúty** Asociatívne pole s doplňujúcim popisom, napr. `{color = "red", height = "0.2"}`
 * **Materiál** Farba, textúra, všetko čo partí k výzoru.
