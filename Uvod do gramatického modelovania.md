@@ -6,6 +6,14 @@ Gramatiky pre procedurálne modelovanie sa začali používať v 70-tych rokoch.
 # Základné princípy
 _Gramatika_ je súbor pravidiel, ktoré menia objekty v scéne. Každé pravidlo má presne defnované aké objekty môže meniť a akým spôsobom ich mení. Zatiaľ si veľmi neformálne môžeme predstaviť pravidlo, ktoré končeku halúzky pridá púčik. Gramatike musíme na začiatku zadať neprázdnu _počiatočnú scénu_, na ktorej bude pracovať až kým sa všetky objekty nedostanú do _finálneho_ stavu. Finálny stav objektu sa dá určiť pomocou podmienok typu "Ak je to púčik, tak je finálny". Objekt sa stane finálnym aj vtedy, keď sa už nedá pozmeniť žiadnym pravidlom. Gramatika sa ľahko môže zacykliť, preto zvykneme po nejakom (veľkom) počte odvodení vyhlásiť scénu za finálnu.
 
+# Scéna a objekty
+Počiatočná scéna zvyčajne obsahuje jeden jednoduchý objekt, ktorý sa ďalej vyvíja. Každý objekt v sebe nesie niekoľko typov informácií:
+* **Poloha** Matica určujúca polohu v priestore (pozícia, natočenie, zväčšnie).
+* **Geometria **Originálny koncept pracoval iba s kvádrami. Rozšíril som ho na ľubovoľné polyhedrá.
+* **Symbol** Pozostatok z textových gramatík, používa sa pre základný popis objektu a hľadanie vhodných pravidiel.
+* **Atribúty** 
+* **Materiál** Farba, textúra, všetko čo partí k výzoru.
+
 # Príkazy a pravidlá
 Pravidlo je postupnosť príkazov. Len posledný príkaz môže objekty deliť alebo spájať. Terminológia pri rozlišovaní príkazov a pravidiel býva často nedôsledná. Napokon z kontextu sa väčšinou dá rýchlo a jednoznačne pochopiť či sa formálne jedná o pravidlo alebo príkaz. 
 
