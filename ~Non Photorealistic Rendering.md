@@ -6,3 +6,6 @@
 * [NPR siggraph course](http://gfx.cs.princeton.edu/proj/sg05lines/course7-4-npr.pdf)
 * [NPR gallery](http://www.red3d.com/cwr/npr/)
 * [Color temperature model](http://www.cs.utah.edu/~gooch/SIG98/abstract.html)
+
+# Overview
+* http://www.cl.cam.ac.uk/teaching/0910/RSL/Richardt.pdf
