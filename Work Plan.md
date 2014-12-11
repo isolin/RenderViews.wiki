@@ -22,3 +22,22 @@
 --- termíny v ktorých budem pisať kod sa možu posúvať podľa problémov ktoré budú vznikať. 
 Takisto plánovanie práce ešte prisposobím 
 predmetom Baklarska práca a seminar o bakalarskej praci 
+
+
+
+# Adam - Graph Exploration
+## Plán práce
+* **30.10.2014** - web stránka pre bak. prácu odoslaná vyučujcemu
+* **6.11.2014** - schválenie zadania bak. práce
+* **27.11.2014** - zbieranie zdrojov
+* **31.12.2014** - prehľad zdrojov
+* **6.1.2015** - vytvorenie východiskovej kapitoly (10+ strán), odoslanie na skontrolovanie
+* **12.1.2015** - odoslanie a konzultácia východiskovej kapitoly s vyučujúcim Úvodu do bak. práce
+* **31.1.2015** - vytvorenie prvého prototypu - zobrazenie grafu súvisiaceho s modelom
+* **15.2.2015** - preskúmanie možností interakcie medzi grafom a modelom
+* **28.2.2015** - zakomponovanie základnej interakcie do grafu - po kliku na uzol v grafe sa zobrazí vybratá časť v modeli a naopak
+* **16.3.2015** - písanie ďalšej kapitoly bak. práce
+* **31.3.2015** - implementácia zhlukovania a expandovania uzlov grafu
+* **16.4.2015** - implementácia ďalšej interakcia grafu s modelom - expandovanie grafu podľa vybranej časti v modeli, preskupovanie grafu
+* **30.4.2015** - písanie ďalších kapitol bak. práce, oprava chýb v grafe
+* **15.5.2015** - skontrolovanie, dopísanie bak. práce
