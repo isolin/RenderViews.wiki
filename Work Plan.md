@@ -41,3 +41,16 @@ predmetom Baklarska práca a seminar o bakalarskej praci
 * **16.4.2015** - implementácia ďalšej interakcia grafu s modelom - expandovanie grafu podľa vybranej časti v modeli, preskupovanie grafu
 * **30.4.2015** - písanie ďalších kapitol bak. práce, oprava chýb v grafe
 * **15.5.2015** - skontrolovanie, dopísanie bak. práce
+
+
+# Anikó- 
+## Plán práce
+* **6.11.2014** - schválenie zadania 
+* **27.11.2014** - zbieranie zdrojov
+* **31.12.2014** - preštudovanie zdrojov
+* **20.1.2015** - napísať 5 strán do bak. práce a odoslať na skontrolovanie
+* **29.1.2015** - odoslanie kapitoly pre vyučujúcich
+* **31.1.2015** - vytvorenie prvého prototypu
+* **16.3.2015** - písanie ďalšej kapitoly bak. práce
+* **30.4.2015** - písanie ďalších kapitol bak. práce
+* **15.5.2015** - skontrolovanie, dopísanie bak. práce
