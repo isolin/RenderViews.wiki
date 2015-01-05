@@ -43,7 +43,7 @@ predmetom Baklarska práca a seminar o bakalarskej praci
 * **15.5.2015** - skontrolovanie, dopísanie bak. práce
 
 
-# Anikó- 
+# Anikó- Interaktívna vizualizácia procedurálnych 3D modelov
 ## Plán práce
 * **6.11.2014** - schválenie zadania 
 * **27.11.2014** - zbieranie zdrojov
