@@ -50,7 +50,8 @@ predmetom Baklarska práca a seminar o bakalarskej praci
 * **31.12.2014** - preštudovanie zdrojov
 * **20.1.2015** - napísať 5 strán do bak. práce a odoslať na skontrolovanie
 * **29.1.2015** - odoslanie kapitoly pre vyučujúcich
-* **31.1.2015** - vytvorenie prvého prototypu
+* **28.2.2015** - programovanie zvýraznenia pomocou farebnosti
+* **28.3.2015** - programovanie lokalizácie súrodencov, najbližší predok a pod.
 * **16.3.2015** - písanie ďalšej kapitoly bak. práce
 * **30.4.2015** - písanie ďalších kapitol bak. práce
 * **15.5.2015** - skontrolovanie, dopísanie bak. práce
