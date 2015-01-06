@@ -43,7 +43,7 @@ predmetom Baklarska práca a seminar o bakalarskej praci
 * **15.5.2015** - skontrolovanie, dopísanie bak. práce
 
 
-# Anikó- Interaktívna vizualizácia procedurálnych 3D modelov
+# Anikó - Interaktívna vizualizácia procedurálnych 3D modelov
 ## Plán práce
 * **6.11.2014** - schválenie zadania 
 * **27.11.2014** - zbieranie zdrojov
@@ -51,7 +51,24 @@ predmetom Baklarska práca a seminar o bakalarskej praci
 * **20.1.2015** - napísať 5 strán do bak. práce a odoslať na skontrolovanie
 * **29.1.2015** - odoslanie kapitoly pre vyučujúcich
 * **28.2.2015** - programovanie zvýraznenia pomocou farebnosti
-* **28.3.2015** - programovanie lokalizácie súrodencov, najbližší predok a pod.
-* **16.3.2015** - písanie ďalšej kapitoly bak. práce
+* **18.3.2015** - programovanie lokalizácie súrodencov, najbližší predok a pod.
+* **26.3.2015** - písanie ďalšej kapitoly bak. práce
 * **30.4.2015** - písanie ďalších kapitol bak. práce
 * **15.5.2015** - skontrolovanie, dopísanie bak. práce
+
+
+
+# Andrej - Nefotorealistické real-time rendering techniky pre procedurálne modely
+## Plán práce
+* **6.11.2014** - schválenie zadania
+* **22.11.2014** - oboznámenie sa s problematikou
+* **26.11.2014** - vytvorenie prezentácie ohľadom bakalárskej témy
+* **29.11.2014** - zbieranie zdrojov
+* **31.12.2014** - preštudovanie zdrojov
+* **20.1.2015** - napísať 5 strán do bak. práce a odoslať na skontrolovanie
+* **29.1.2015** - odoslanie kapitoly pre vyučujúcich
+* **28.2.2015** - programovanie základných renderovacích techník
+* **16.3.2015** - písanie ďalšej kapitoly bak. práce
+* **28.3.2015** - programovanie pokročilých renderovacích techník
+* **30.4.2015** - písanie ďalších kapitol bak. práce
+* **15.5.2015** - skontrolovanie, finálne úpravy bak. práce
