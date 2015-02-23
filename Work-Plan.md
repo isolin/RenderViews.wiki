@@ -53,10 +53,10 @@ predmetom Baklarska práca a seminar o bakalarskej praci
 * **28.2.2015** - programovanie zvýraznenia pomocou farebnosti
 * **4.3.2015** - Dú4 na bakalársky seminár, opravenie chýb v prvých piatich stranách
 * **18.3.2015** - programovanie lokalizácie súrodencov, najbližší predok a pod.
-* **  . .2015** - Depth-Of-Field
-* **  . .2015** - Deformaciu Perspektivy v image-space
 * **26.3.2015** - písanie ďalšej kapitoly bak. práce
-* **30.4.2015** - písanie ďalších kapitol bak. práce
+* **10.4.2015** - Depth-Of-Field
+* **30.4.2015** - Deformaciu Perspektivy v image-space
+* **5.5.2015** - písanie ďalších kapitol bak. práce
 * **15.5.2015** - skontrolovanie, dopísanie bak. práce
 * **31.5.2015** - termín odovzdania bc práce
 
