@@ -7,5 +7,6 @@
 * [NPR gallery](http://www.red3d.com/cwr/npr/)
 * [Color temperature model](http://www.cs.utah.edu/~gooch/SIG98/abstract.html)
 * [fajn zdroj](http://ar3f.in/edges_silhouettes.html)
+
 # Overview
 * http://www.cl.cam.ac.uk/teaching/0910/RSL/Richardt.pdf
