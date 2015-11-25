@@ -1,6 +1,6 @@
-* draft submission = April, 30th
-* review received = 8-10 May
-* submission = May, 16th
+* draft submission = 30th April, 2016
+* review received = 8-10 May 2016
+* submission = 16th May, 2016
 
 # Robert -Photorealistic Rendering
 ## Milestones ...
